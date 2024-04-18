@@ -1,1 +1,0 @@
-![reid_demo](https://github.com/SZucchini/runner-reid/assets/78769319/9000d856-b904-45e4-99ca-3e0e1d70c92c)
